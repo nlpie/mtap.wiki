@@ -1,3 +1,21 @@
+# Prior to tag:
+
+```bash
+cd go
+go generate doc.go
+```
+
+Then commit.
+
+# Tagging
+
+Example:
+```bash
+git tag v0.3.0
+git push origin v0.3.0
+git push upstream v0.3.0
+```
+
 # Publishing Python to PyPI
 
 ```bash
@@ -41,3 +59,7 @@ Copy contents from _build/html to [[https://github.com/nlpie/mtap-python-api]].
 # Javadoc
 
 Copy contents of java/build/docs/javadoc to [[https://github.com/nlpie/mtap/tree/gh-pages/api/javadoc]].
+
+# Go Gateway swaggers
+
+Copy go/api/v1/ events.swagger.json and processing.swagger.json to [[https://github.com/nlpie/mtap/tree/gh-pages/api/swagger]].
