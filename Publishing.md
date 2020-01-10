@@ -1,4 +1,4 @@
-# Prior to tag:
+# Prior to tag
 
 ```bash
 cd go
