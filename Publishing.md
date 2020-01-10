@@ -1,0 +1,43 @@
+# Publishing Python to PyPI
+
+```bash
+cd python
+python setup.py build_py sdist bdist_wheel
+twine check dist/mtap-${VERSION:?}.tar.gz
+twine upload dist/mtap-${VERSION:?}.tar.gz
+twine check dist/mtap-${VERSION:?}-py3-none-any.whl
+twine upload dist/mtap-${VERSION:?}-py3-none-any.whl
+```
+
+This will prompt for a username / password twice.
+
+# Publishing Java to Maven Central
+
+Make sure you have gpg installed for signing and the following $HOME/.gradle/gradle.properties variables:
+
+```text
+signing.gnupg.keyName=
+
+sonatypeUsername=
+sonatypePassword=
+```
+
+Then:
+
+```bash
+cd java
+./gradlew clean build publish
+```
+
+# Python docs
+
+```bash
+cd python/docs
+make html
+```
+
+Copy contents from _build/html to [[https://github.com/nlpie/mtap-python-api]].
+
+# Javadoc
+
+Copy contents of java/build/docs/javadoc to [[https://github.com/nlpie/mtap/tree/gh-pages/api/javadoc]].
