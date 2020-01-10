@@ -5,6 +5,8 @@ cd go
 go generate doc.go
 ```
 
+Update version numbers in README.md.
+
 Then commit.
 
 # Tagging
