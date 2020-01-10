@@ -47,6 +47,8 @@ cd java
 ./gradlew clean build publish
 ```
 
+Go to [[https://oss.sonatype.org/]] and close then release the staging repository.
+
 # Python docs
 
 ```bash
