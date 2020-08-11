@@ -21,7 +21,6 @@ git push upstream v0.3.0
 # Publishing Python to PyPI
 
 ```bash
-cd python
 python setup.py build_py sdist bdist_wheel
 twine check dist/mtap-${VERSION:?}.tar.gz
 twine upload dist/mtap-${VERSION:?}.tar.gz
