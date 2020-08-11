@@ -13,7 +13,7 @@ Then commit.
 
 Example:
 ```bash
-git tag v0.3.0
+git tag -a -s v0.3.0 -m "Release Message"
 git push origin v0.3.0
 git push upstream v0.3.0
 ```
