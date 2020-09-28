@@ -65,4 +65,4 @@ Copy contents of java/build/docs/javadoc to [[https://github.com/nlpie/mtap/tree
 
 # Go Gateway swaggers
 
-Copy go/api/v1/ events.swagger.json and processing.swagger.json to [[https://github.com/nlpie/mtap/tree/gh-pages/api/swagger]].
+Copy go/mtap/api/v1/ events.swagger.json and processing.swagger.json to [[https://github.com/nlpie/mtap/tree/gh-pages/api/swagger]].
