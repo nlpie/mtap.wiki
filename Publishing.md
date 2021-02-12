@@ -22,10 +22,8 @@ git push upstream v0.3.0
 
 ```bash
 python setup.py build_py sdist bdist_wheel
-twine check dist/mtap-${VERSION:?}.tar.gz
-twine upload dist/mtap-${VERSION:?}.tar.gz
-twine check dist/mtap-${VERSION:?}-py3-none-any.whl
-twine upload dist/mtap-${VERSION:?}-py3-none-any.whl
+twine check dist/mtap-${VERSION:?}.tar.gz dist/mtap-${VERSION:?}-py3-none-any.whl
+twine upload dist/mtap-${VERSION:?}.tar.gz dist/mtap-${VERSION:?}-py3-none-any.whl
 ```
 
 This will prompt for a username / password twice.
