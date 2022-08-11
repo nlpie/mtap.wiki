@@ -19,7 +19,7 @@ python setup.py bdist_wheel
 
 ```shell script
 cd java
-./gradlew build fatJar
+./gradlew build shadowJar
 ```
 
 ### Building the Go HTTP API Gateway distributables
