@@ -1,18 +1,35 @@
-
 # Developer stuff
+
+## Assumptions
+
+For python, it's assumed you are working from a Python 3.7+ virtual environment.
+
+
 
 ## Building
 
-### Building the generated Python protobuf files
+### Generate proto files
 
+Install tools:
 ```shell script
-python setup.py clean build_py
+pip install grpcio-tools
+```
+
+Generate protos:
+```shell script
+python -m grpc_tools.protoc -Ithird_party/api-common-protos-0.1.0 -Iproto --python_out=python --pyi_out=python --grpc_python_out=python proto/mtap/api/v1/*.proto
 ```
 
 ### Building a python distributable
 
+Install build:
 ```shell script
-python setup.py bdist_wheel
+pip install build 
+```
+
+Build distributables:
+```shell script
+python -m build
 ```
 
 ### Building the Java Framework
@@ -39,14 +56,14 @@ cd go
 go install mtap-gateway/mtap-gateway.go 
 ```
 
-# Testing
+## Testing
 
 ## Running Python unit tests
 
 The python unit tests run using the version of MTAP installed to the site-packages: 
 
 ```shell script
-pip install .\[tests]
+pip install .[tests]
 pytest python/tests
 ```
 
@@ -67,21 +84,21 @@ cd go
 go install mtap-gateway/mtap-gateway.go
 ```
 
-Second, the Java framework fat jar needs to be built. From the root directory:
+Second, the Java framework shadow jar needs to be built. From the root directory:
 
 ```shell script
 cd java
-./gradlew build fatJar
+./gradlew build shadowJar
 ``` 
 
-If you want to test service discovery via consul, consul needs to be started. From another terminal:
+If you want to test service discovery via consul, consul needs to be [installed (it is not provided by mtap) and] started. From another terminal:
 
 ```shell script
-consul agent -dev -ui
+consul agent -dev
 ```
 
 Now we're ready to run the integration tests, from the root directory:
 ```shell script
-pip install .\[tests]
-MTAP_JAR=java/build/libs/mtap-all-[MTAP VERSION GOES HERE] pytest python/tests --consul --integration
+pip install .[tests]
+pytest python/tests --consul --integration --gateway
 ```
