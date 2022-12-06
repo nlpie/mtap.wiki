@@ -4,6 +4,13 @@
 
 For python, it's assumed you are working from a Python 3.7+ virtual environment.
 
+```shell script
+python3 -m venv venv
+source venv/bin/activate
+```
+
+For Java you should have JDK 9+ installed (https://adoptium.net/).
+
 
 
 ## Building
@@ -76,7 +83,7 @@ cd java
 
 ## Running integration tests
 
-First, the go gateway needs to be installed and ``$GOROOT/bin`` needs to be on your ``$PATH``. From 
+First, the go gateway needs to be installed and ``$GOROOT/bin`` needs to be on your ``$PATH`` (https://go.dev/dl/). From 
 the root directory:
 
 ```shell script
