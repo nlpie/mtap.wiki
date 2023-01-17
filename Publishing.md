@@ -13,14 +13,16 @@ Then commit.
 
 Example:
 ```bash
-git tag -a -s v0.3.0 -m "Release Message"
-git push origin v0.3.0
-git push upstream v0.3.0
+export VERSION=v1.0.0-rc.4
+git tag -a -s ${VERSION:?} -m "Release Message"
+git push origin ${VERSION:?}
+git push upstream ${VERSION:?}
 ```
 
 # Publishing Python to PyPI
 
 ```bash
+export VERSION=1.0.0rc4
 pip install build twine
 rm -r build
 python -m build --sdist --wheel
