@@ -68,3 +68,9 @@ Copy contents of java/build/docs/javadoc to [[https://github.com/nlpie/mtap/tree
 # Go Gateway swaggers
 
 Copy go/mtap/api/v1/ events.swagger.json and processing.swagger.json to [[https://github.com/nlpie/mtap/tree/gh-pages/api/swagger]].
+
+# GitHub Release
+
+Create the GitHub Releases entry summarizing changes and incompatibilities.
+
+Change the name of the "Next Release" milestone to the released version and create a new "Next Release" milestone.
