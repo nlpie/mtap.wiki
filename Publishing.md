@@ -1,5 +1,12 @@
 # Prior to tag
 
+Create release branch.
+
+```bash
+export VERSION=v1.y.z
+git checkout -b release/${VERSION:?}
+```
+
 ```bash
 cd go
 go generate doc.go
@@ -7,13 +14,24 @@ go generate doc.go
 
 Update version numbers in README.md.
 
-Then commit.
+Then commit, create and merge PR, and switch back to main.
+
+```
+git commit -a -m "Release ${VERSION#v}"
+git push origin release/${VERSION:?}
+gh pr create
+```
+
+```
+git checkout main
+git pull upstream main
+git push origin
+```
 
 # Tagging
 
 Example:
 ```bash
-export VERSION=v1.y.z
 git tag -a -s ${VERSION:?} -m "Release Message"
 git push origin ${VERSION:?}
 git push upstream ${VERSION:?}
@@ -28,8 +46,6 @@ python -m build -sw
 twine check dist/*
 twine upload dist/*
 ```
-
-This will prompt for a username / password twice.
 
 # Publishing Java to Maven Central
 
