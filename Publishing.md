@@ -13,7 +13,7 @@ Then commit.
 
 Example:
 ```bash
-export VERSION=v1.0.0-rc.4
+export VERSION=v1.y.z
 git tag -a -s ${VERSION:?} -m "Release Message"
 git push origin ${VERSION:?}
 git push upstream ${VERSION:?}
