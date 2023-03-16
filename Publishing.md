@@ -22,12 +22,11 @@ git push upstream ${VERSION:?}
 # Publishing Python to PyPI
 
 ```bash
-export VERSION=1.0.0rc4
 pip install build twine
-rm -r build
-python -m build --sdist --wheel
-twine check dist/mtap-${VERSION:?}.tar.gz dist/mtap-${VERSION:?}-py3-none-any.whl
-twine upload dist/mtap-${VERSION:?}.tar.gz dist/mtap-${VERSION:?}-py3-none-any.whl
+rm -r build dist
+python -m build -sw
+twine check dist/*
+twine upload dist/*
 ```
 
 This will prompt for a username / password twice.
