@@ -12,8 +12,6 @@ cd go
 go generate doc.go
 ```
 
-Update version numbers in README.md.
-
 Then commit, create and merge PR, and switch back to main.
 
 ```
@@ -67,23 +65,6 @@ cd java
 ```
 
 Go to [[https://oss.sonatype.org/]] and close then release the staging repository.
-
-# Python docs
-
-```bash
-cd python/docs
-make html
-```
-
-Copy contents from _build/html to [[https://github.com/nlpie/mtap-python-api]].
-
-# Javadoc
-
-Copy contents of java/build/docs/javadoc to [[https://github.com/nlpie/mtap/tree/gh-pages/api/javadoc]].
-
-# Go Gateway swaggers
-
-Copy go/mtap/api/v1/ events.swagger.json and processing.swagger.json to [[https://github.com/nlpie/mtap/tree/gh-pages/api/swagger]].
 
 # GitHub Release
 
