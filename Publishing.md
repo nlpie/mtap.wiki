@@ -32,7 +32,6 @@ Tag the commit on main with the release tag and then push tag to upstream remote
 ```bash
 git tag -a -s ${VERSION:?} -m "Release Message"
 git push origin ${VERSION:?}
-git push upstream ${VERSION:?}
 ```
 
 # Publishing Python to PyPI
