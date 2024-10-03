@@ -22,8 +22,7 @@ gh pr create
 
 ```
 git checkout main
-git pull upstream main
-git push origin
+git pull
 ```
 
 # Tagging
