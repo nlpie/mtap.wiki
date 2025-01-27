@@ -29,7 +29,7 @@ python -m grpc_tools.protoc -Ithird_party/api-common-protos-0.1.0 -Iproto --pyth
 
 ### Do this when grpcio-tools in the \[build-system\].requires is updated
 
-Check the 
+Check the bundled protobuf version:
 ```
 pip install --upgrade grpcio-tools==[version]
 python -m grpc_tools.protoc --version
