@@ -27,6 +27,23 @@ Generate protos:
 python -m grpc_tools.protoc -Ithird_party/api-common-protos-0.1.0 -Iproto --python_out=python --pyi_out=python --grpc_python_out=python proto/mtap/api/v1/*.proto
 ```
 
+### Do this when grpcio-tools in the \[build-system\].requires is updated
+
+Check
+```
+python -m grpc_tools.protoc --version
+```
+
+It will output something like ``libprotoc 27.2``.
+
+Update
+```toml
+dependencies = [
+    ...
+    "protobuf>=5.27.2",
+    ...
+```
+
 ### Building a python distributable
 
 Install build:
