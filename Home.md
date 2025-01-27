@@ -29,14 +29,15 @@ python -m grpc_tools.protoc -Ithird_party/api-common-protos-0.1.0 -Iproto --pyth
 
 ### Do this when grpcio-tools in the \[build-system\].requires is updated
 
-Check
+Check the 
 ```
+pip install --upgrade grpcio-tools==[version]
 python -m grpc_tools.protoc --version
 ```
 
 It will output something like ``libprotoc 27.2``.
 
-Update
+Then in ``pyproject.toml`` update the \[project\].dependencies block:
 ```toml
 dependencies = [
     ...
